@@ -1,0 +1,62 @@
+{
+  "pago_id": "ACC-PAY-2026-00011",
+  "fecha": "2026-03-11",
+  "forma_pago": "EFECTIVO",
+  "monto_pagado": 115.00,
+  "moneda": "USD",
+
+  "empresa": {
+    "ruc": "1234567890001",
+    "razon_social": "MI EMPRESA S.A.",
+    "nombre_comercial": "MI EMPRESA",
+    "establecimiento": "001",
+    "punto_de_emision": "001",
+    "direccion_matriz": "Av. Principal 123",
+    "direccion_establecimiento": "Av. Principal 123"
+  },
+
+  "cliente": {
+    "nombre": "Juan Pérez",
+    "ruc": "1234567890",
+    "email": "juan@email.com",
+    "telefono": "0991234567",
+    "direccion": "Calle Secundaria 456",
+    "numero": "0991234567"
+  },
+
+  "facturas": [
+    {
+      "factura_id": "FAC-001",
+      "fecha_factura": "2026-03-11",
+      "monto_factura": 115.00,
+      "monto_pagado": 115.00,
+      "subtotal": 100.00,
+      "total_impuestos": 15.00,
+      "descuento": 0,
+      "total": 115.00,
+      "articulos": [
+        {
+          "codigo": "PROD-001",
+          "nombre": "Producto de ejemplo",
+          "cantidad": 2,
+          "precio": 50.00
+        }
+      ],
+      "impuestos": [
+        {
+          "descripcion": "IVA",
+          "cuenta": "IVA15",
+          "tasa": 15,
+          "monto": 15.00
+        }
+      ],
+      "descuentos": [
+        {
+          "tipo": "Descuento promocional",
+          "descripcion": "Descuento por volumen",
+          "monto": 5.00
+        }
+      ]
+    }
+  ]
+}

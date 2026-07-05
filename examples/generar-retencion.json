@@ -1,0 +1,46 @@
+{
+  "tipo_documento": "retencion",
+  "pago_id": "ACC-PAY-2026-00016",
+  "fecha": "2026-03-14",
+
+  "empresa": {
+    "signatureID": "alixon",
+    "ruc": "0504357930001",
+    "razon_social": "CHILUISA SANGOQUIZA ALIXON MAURICIO",
+    "nombre_comercial": "CHILUISA SANGOQUIZA ALIXON MAURICIO",
+    "establecimiento": "001",
+    "punto_de_emision": "002",
+    "direccion_matriz": "SIMON RODRIGUEZ SN Y LA FLORIDA",
+    "direccion_establecimiento": "Sebastián Moreno S/N Francisco García"
+  },
+
+  "cliente": {
+    "nombre": "Servicios Profesionales Zambrano Cía. Ltda.",
+    "ruc": "0504999888001"
+  },
+
+  "retenciones": [
+    {
+      "tipo_impuesto": "renta",
+      "codigo_porcentaje": "303",
+      "tarifa": 10,
+      "base_imponible": 500.00,
+      "documento_sustento": {
+        "tipo": "01",
+        "numero": "001-001-000000045",
+        "fecha_emision": "2026-03-10"
+      }
+    },
+    {
+      "tipo_impuesto": "iva",
+      "codigo_porcentaje": "7",
+      "tarifa": 100,
+      "base_imponible": 75.00,
+      "documento_sustento": {
+        "tipo": "01",
+        "numero": "001-001-000000045",
+        "fecha_emision": "2026-03-10"
+      }
+    }
+  ]
+}

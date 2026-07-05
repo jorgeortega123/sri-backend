@@ -1,0 +1,41 @@
+{
+  "tipo_documento": "liquidacion",
+  "pago_id": "ACC-PAY-2026-00014",
+  "fecha": "2026-03-14",
+  "forma_pago": "EFECTIVO",
+  "monto_pagado": 57.50,
+  "moneda": "USD",
+
+  "empresa": {
+    "signatureID": "alixon",
+    "ruc": "0504357930001",
+    "razon_social": "CHILUISA SANGOQUIZA ALIXON MAURICIO",
+    "nombre_comercial": "CHILUISA SANGOQUIZA ALIXON MAURICIO",
+    "establecimiento": "001",
+    "punto_de_emision": "002",
+    "direccion_matriz": "SIMON RODRIGUEZ SN Y LA FLORIDA",
+    "direccion_establecimiento": "Sebastián Moreno S/N Francisco García"
+  },
+
+  "cliente": {
+    "nombre": "María Quishpe",
+    "ruc": "1712345678",
+    "direccion": "Comunidad San José, Latacunga"
+  },
+
+  "facturas": [
+    {
+      "articulos": [
+        {
+          "codigo": "AGR-001",
+          "nombre": "Papas cosecha propia (quintal)",
+          "cantidad": 5,
+          "precio": 10.00
+        }
+      ],
+      "impuestos": [
+        { "tasa": 15 }
+      ]
+    }
+  ]
+}

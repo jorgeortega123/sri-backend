@@ -1,0 +1,50 @@
+{
+  "tipo_documento": "nota_credito",
+  "pago_id": "ACC-PAY-2026-00012",
+  "fecha": "2026-03-14",
+  "forma_pago": "EFECTIVO",
+  "monto_pagado": 115.00,
+  "moneda": "USD",
+
+  "documento_modificado": {
+    "tipo": "01",
+    "numero": "001-002-000005011",
+    "fecha_emision": "2026-03-11"
+  },
+  "motivo": "Devolución de mercadería por producto defectuoso",
+
+  "empresa": {
+    "signatureID": "alixon",
+    "ruc": "0504357930001",
+    "razon_social": "CHILUISA SANGOQUIZA ALIXON MAURICIO",
+    "nombre_comercial": "CHILUISA SANGOQUIZA ALIXON MAURICIO",
+    "establecimiento": "001",
+    "punto_de_emision": "002",
+    "direccion_matriz": "SIMON RODRIGUEZ SN Y LA FLORIDA",
+    "direccion_establecimiento": "Sebastián Moreno S/N Francisco García"
+  },
+
+  "cliente": {
+    "nombre": "Juan Pérez",
+    "ruc": "1234567890",
+    "email": "juan@email.com",
+    "telefono": "0991234567",
+    "direccion": "Calle Secundaria 456"
+  },
+
+  "facturas": [
+    {
+      "articulos": [
+        {
+          "codigo": "PROD-001",
+          "nombre": "Producto de ejemplo (devuelto)",
+          "cantidad": 2,
+          "precio": 50.00
+        }
+      ],
+      "impuestos": [
+        { "tasa": 15 }
+      ]
+    }
+  ]
+}

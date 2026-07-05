@@ -1,0 +1,53 @@
+{
+  "tipo_documento": "guia_remision",
+  "pago_id": "ACC-PAY-2026-00015",
+
+  "empresa": {
+    "signatureID": "alixon",
+    "ruc": "0504357930001",
+    "razon_social": "CHILUISA SANGOQUIZA ALIXON MAURICIO",
+    "nombre_comercial": "CHILUISA SANGOQUIZA ALIXON MAURICIO",
+    "establecimiento": "001",
+    "punto_de_emision": "002",
+    "direccion_matriz": "SIMON RODRIGUEZ SN Y LA FLORIDA",
+    "direccion_establecimiento": "Sebastián Moreno S/N Francisco García"
+  },
+
+  "transportista": {
+    "nombre": "Carlos Transportes S.A.",
+    "identificacion": "0502345678001",
+    "tipo_identificacion": "ruc",
+    "placa": "ABC-1234"
+  },
+
+  "fecha_inicio_transporte": "2026-03-14",
+  "fecha_fin_transporte": "2026-03-15",
+  "direccion_partida": "Bodega Principal - Av. Principal 123, Latacunga",
+
+  "destinatarios": [
+    {
+      "nombre": "Juan Pérez",
+      "identificacion": "1234567890",
+      "tipo_identificacion": "cedula",
+      "direccion": "Calle Secundaria 456, Quito",
+      "motivo_traslado": "Venta",
+      "documento_sustento": {
+        "tipo": "01",
+        "numero": "001-002-000005011",
+        "fecha_emision": "2026-03-14"
+      },
+      "articulos": [
+        {
+          "codigo": "PROD-001",
+          "nombre": "Producto de ejemplo",
+          "cantidad": 2
+        },
+        {
+          "codigo": "PROD-002",
+          "nombre": "Accesorio incluido",
+          "cantidad": 1
+        }
+      ]
+    }
+  ]
+}

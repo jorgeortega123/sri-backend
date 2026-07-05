@@ -1,0 +1,28 @@
+name = "backend-sri"
+main = "src/index.worker.ts"
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
+
+# Variables de entorno (se configuran en Cloudflare Dashboard o via wrangler secret)
+# Variables sensibles (secrets):
+# - SIGNATURAPWD: Contraseña del certificado P12
+# - P12_CERTIFICATE: Contenido del certificado P12 en base64
+
+# Variables de entorno regulares (pueden ir en wrangler.toml o dashboard):
+[vars]
+AMBIENTE = "test"
+PORT = "3001"
+
+# Bindings para R2 (Almacenamiento de objetos)
+[[r2_buckets]]
+binding = "R2"
+bucket_name = "signatures"
+preview_bucket_name = "signatures"
+
+# Reglas para routing de rutas en Cloudflare
+# [[routes]]
+# pattern = "facturacion.tu-dominio.com/*"
+# custom_domain = true
+
+[build]
+command = "npm run build:worker"

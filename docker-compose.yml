@@ -1,0 +1,27 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: backend-sri-factura
+    ports:
+      - "3001:3001"
+    environment:
+      - AMBIENTE=${AMBIENTE:-test}
+      - PORT=3001
+      - NODE_ENV=production
+      - TZ=America/Guayaquil
+    restart: unless-stopped
+    volumes:
+      - ./p12:/app/p12:ro
+      - ./xml:/app/xml
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+    networks:
+      - bench-network
+networks:
+  bench-network:
+    external: true

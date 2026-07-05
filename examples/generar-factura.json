@@ -1,0 +1,56 @@
+{
+  "tipo_documento": "factura",
+  "pago_id": "ACC-PAY-2026-00011",
+  "fecha": "2026-03-14",
+  "forma_pago": "EFECTIVO",
+  "monto_pagado": 115.00,
+  "moneda": "USD",
+
+  "empresa": {
+    "signatureID": "alixon",
+    "ruc": "0504357930001",
+    "razon_social": "CHILUISA SANGOQUIZA ALIXON MAURICIO",
+    "nombre_comercial": "CHILUISA SANGOQUIZA ALIXON MAURICIO",
+    "establecimiento": "001",
+    "punto_de_emision": "002",
+    "direccion_matriz": "SIMON RODRIGUEZ SN Y LA FLORIDA",
+    "direccion_establecimiento": "Sebastián Moreno S/N Francisco García"
+  },
+
+  "cliente": {
+    "nombre": "Juan Pérez",
+    "ruc": "1234567890",
+    "email": "juan@email.com",
+    "telefono": "0991234567",
+    "direccion": "Calle Secundaria 456"
+  },
+
+  "facturas": [
+    {
+      "factura_id": "FAC-001",
+      "articulos": [
+        {
+          "codigo": "PROD-001",
+          "nombre": "Producto de ejemplo",
+          "cantidad": 2,
+          "precio": 50.00
+        }
+      ],
+      "impuestos": [
+        {
+          "descripcion": "IVA",
+          "cuenta": "IVA15",
+          "tasa": 15,
+          "monto": 15.00
+        }
+      ],
+      "descuentos": [
+        {
+          "tipo": "Descuento promocional",
+          "descripcion": "Descuento por volumen",
+          "monto": 5.00
+        }
+      ]
+    }
+  ]
+}

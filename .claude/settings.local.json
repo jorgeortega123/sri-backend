@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(tree:*)",
+      "Bash(find:*)",
+      "Bash(npm run build:*)",
+      "Bash(findstr:*)",
+      "Bash(npx tsx:*)",
+      "Bash(dir:*)",
+      "Bash(npm install:*)",
+      "Bash(wrangler:*)",
+      "Bash(npx wrangler r2 bucket create:*)",
+      "Bash(npx wrangler r2 object put:*)",
+      "Bash(npm run build:worker)",
+      "Bash(npm run deploy:worker:*)",
+      "Bash(npx wrangler r2 bucket list:*)",
+      "Bash(npx wrangler r2 object list signatures:*)",
+      "Bash(npx wrangler r2 object get:*)",
+      "Bash(npx wrangler secret:*)",
+      "Bash(npx wrangler deploy:*)",
+      "WebSearch",
+      "Bash(xargs grep -l \"formaPago\\\\|FORMAS_PAGO\\\\|PAYMENT_METHOD\")",
+      "Bash(npx tsc *)",
+      "Bash(git init:*)",
+      "Bash(git remote:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}

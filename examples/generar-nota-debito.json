@@ -1,0 +1,46 @@
+{
+  "tipo_documento": "nota_debito",
+  "pago_id": "ACC-PAY-2026-00013",
+  "fecha": "2026-03-14",
+  "forma_pago": "TRANSFERENCIA",
+  "monto_pagado": 20.00,
+  "moneda": "USD",
+
+  "documento_modificado": {
+    "tipo": "01",
+    "numero": "001-002-000005011",
+    "fecha_emision": "2026-03-11"
+  },
+
+  "razones": [
+    {
+      "descripcion": "Interés por mora (30 días)",
+      "valor": 15.00
+    },
+    {
+      "descripcion": "Gasto administrativo de cobro",
+      "valor": 5.00
+    }
+  ],
+
+  "empresa": {
+    "signatureID": "alixon",
+    "ruc": "0504357930001",
+    "razon_social": "CHILUISA SANGOQUIZA ALIXON MAURICIO",
+    "nombre_comercial": "CHILUISA SANGOQUIZA ALIXON MAURICIO",
+    "establecimiento": "001",
+    "punto_de_emision": "002",
+    "direccion_matriz": "SIMON RODRIGUEZ SN Y LA FLORIDA",
+    "direccion_establecimiento": "Sebastián Moreno S/N Francisco García"
+  },
+
+  "cliente": {
+    "nombre": "Juan Pérez",
+    "ruc": "1234567890",
+    "email": "juan@email.com",
+    "telefono": "0991234567",
+    "direccion": "Calle Secundaria 456"
+  },
+
+  "tasa_iva": 15
+}
